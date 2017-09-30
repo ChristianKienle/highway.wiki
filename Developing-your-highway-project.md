@@ -1,5 +1,4 @@
-# Developing your highway project
-## Creating a simple custom Highway
+# Creating a simple custom Highway
 The `highway` command line tool can be executed with arguments - just like most command line tools. Custom highways make it possible to invoke `highway` with custom commands/arguments. You can think of a highway as code that maps arguments/commands to custom logic, written in Swift. Each new highway project (created using `highway init`) comes with a few custom highways by default. You can see the predefined custom highways in `_highway/main.swift`. The default custom highways look something like this:
 
 ```
@@ -89,7 +88,7 @@ $ highway myHighway
 
 If you omit the command/highway then highway will list all available commands/highways.
 
-## Highways with Dependencies
+# Highways with Dependencies
 A highway can depend on other highways. You specify dependencies between highways in the `main.swift` file:
 
 ```
@@ -115,7 +114,7 @@ In the example above there are three highways, two of which depend on other high
 * `test` depends on `build`: This means that executing `highway test` first executes the `build` highway. Which makes sense because you want to execute the tests only if your project is building.
 * `run` depends on `test`: This means that executing `highway run` first executes the `test` highway (which first executes the `build` highway). This way it is ensured that `highway run` always runs the latest artifact.
 
-## Highways with Results
+# Highways with Results
 
 A highway usually performs a task like building, testing, deploying (or something less impactful). It is not uncommon that a highway produces some kind of (intermediate) result. One example immediately comes to mind:
 
@@ -150,7 +149,7 @@ highways
     .go()
 ```  
 
-## Special Highways
+# Special Highways
 There are a few special highways. Registering for a special highway is straight forward:
 
 ```
