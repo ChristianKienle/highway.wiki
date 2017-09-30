@@ -1,5 +1,3 @@
-# Getting Started
-
 1. [Install highway](#) in 60 seconds or less.
 2. Open Terminal, `cd` to your Xcode or Swift Package Manager project.
 3. Create your first highway build tool: `highway init`
