@@ -13,7 +13,7 @@ Simply paste the following command into a terminal of your choice.
 
 ```
 cd $(mktemp -d -t highway) && \
-git clone -b master https://github.com/ChristianKienle/highway.wiki.git highway && \
+git clone -b master https://github.com/ChristianKienle/highway.git highway && \
 ./highway/scripts/bootstrap.sh
 ```
 
