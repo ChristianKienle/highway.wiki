@@ -14,7 +14,7 @@ Simply paste the following command into a terminal of your choice.
 ```
 cd $(mktemp -d -t highway) && \
 git clone -b master https://github.com/ChristianKienle/highway.git highway && \
-./highway/scripts/bootstrap.sh
+source ./highway/scripts/bootstrap.sh --interactive
 ```
 
 This will checkout highway and run the bootstrap script. The bootstrap script is building highway using Swift Package Manager. The built highway command line tool will be placed (alongside other stuff) in `~/.highway`. Make sure to add `~/.highway/bin` to your `$PATH` after the bootstrap process is finished.
